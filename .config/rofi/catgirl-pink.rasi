@@ -1,0 +1,97 @@
+/* ==========================================================================
+   Catgirl Pink color theme
+
+   Based on the Gruvbox color scheme for Vim by morhetz
+   https://github.com/morhetz/gruvbox
+
+   File: catgirl-pink.rasi
+   Desc: Catgirl Pink colour scheme, built off of the default Gruvbox Dark theme
+   Author: ChloeVenom
+   Source: https://github.com/bardisty/gruvbox-rofi
+   Modified: Mon 15 June 2026 18:13 BST
+   ========================================================================== */
+
+/* alternative drun text */
+
+configuration {
+	display-drun: "search";
+}
+
+* {
+    /* Theme settings */
+    highlight: bold;
+    scrollbar: true;
+
+    /* Gruvbox dark colors */
+    gruvbox-dark-bg0-hard:     #0d000dff;
+    gruvbox-dark-bg0:          #0d000dff;
+    gruvbox-dark-bg2:          #3E003Eff;
+    gruvbox-dark-fg0:          #ffffffff;
+    gruvbox-dark-fg1:          #ffffffff;
+    gruvbox-dark-red-dark:     #cc241dff;
+    gruvbox-dark-red-light:    #fb4934ff;
+    gruvbox-dark-yellow-dark:  #d79921ff;
+    gruvbox-dark-yellow-light: #fabd2fff;
+    gruvbox-dark-gray:         #ff00ffff;
+
+    /* Theme colors */
+    background:                  @gruvbox-dark-bg0-hard;
+    background-color:            @background;
+    foreground:                  @gruvbox-dark-fg1;
+    border-color:                @gruvbox-dark-gray;
+    separatorcolor:              @border-color;
+    scrollbar-handle:            @border-color;
+
+    normal-background:           @background;
+    normal-foreground:           @foreground;
+    alternate-normal-background: @gruvbox-dark-bg0;
+    alternate-normal-foreground: @foreground;
+    selected-normal-background:  @gruvbox-dark-bg2;
+    selected-normal-foreground:  @gruvbox-dark-fg0;
+
+    active-background:           @gruvbox-dark-yellow-dark;
+    active-foreground:           @background;
+    alternate-active-background: @active-background;
+    alternate-active-foreground: @active-foreground;
+    selected-active-background:  @gruvbox-dark-yellow-light;
+    selected-active-foreground:  @active-foreground;
+
+    urgent-background:           @gruvbox-dark-red-dark;
+    urgent-foreground:           @background;
+    alternate-urgent-background: @urgent-background;
+    alternate-urgent-foreground: @urgent-foreground;
+    selected-urgent-background:  @gruvbox-dark-red-light;
+    selected-urgent-foreground:  @urgent-foreground;
+
+}
+
+@import "gruvbox-common"
+
+window {
+    border: 1px;
+    padding: 0px 0px;
+}
+
+inputbar {
+    padding: 10px 10px;
+}
+
+listview {
+    border: 0px;
+    border-color: #ff00ffff;
+    padding: 0px;
+    margin: 0px;
+}
+
+element {
+    padding: 5px 5px;
+    margin: 0px;
+}
+
+scrollbar {
+    width: 0px;
+    handle-width: 8px;
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+}

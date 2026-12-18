@@ -1,0 +1,26 @@
+{
+   "description": "OLED Theme - Pink Edit",
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvMpeZaLs8UVta81ypjr6vP4r+f60PFaXepruLlbmxw/xIg/eR1jo8750Tjzbonv6hSl0VeJWmwSFjxWXXzttg7WBxFC1P5/zMNdvETw5YBXuAYWaNBefkhBqgc1baYlos32Vli0pYNWwqz7YdZk1WpHsK5Cemoy3bcAJ9slbb2CdXj7Lr5fjOB87j46xHD1WgSdOgYUM3/fyt17Q1ppiVxkoIhTLpFJ4Ilk42PbduaaX/AejtZOw2xYZBZiQarr2LK6YaMJvuEFAqQCt/6dK1B4XLWwmY0zxxqm5D+eFqw51udsZpfM2+pF362bBZcNFg5CvkzwewM9lTIU71T00kwIDAQAB",
+   "manifest_version": 3,
+   "name": "OLED Theme - Pink Edit",
+   "theme": {
+      "colors": {
+         "bookmark_text": [ 255, 255, 255 ],
+         "button_background": [13, 0, 13],
+         "frame": [13, 0, 13],
+         "frame_inactive": [13, 0, 13],
+         "ntp_background": [13, 0, 13],
+         "ntp_text": [ 255, 255, 255 ],
+         "tab_background_active": [ 20, 20, 20 ],
+         "tab_background_inactive": [13, 0, 13],
+         "tab_background_separator": [ 200, 200, 200 ],
+         "tab_background_text": [ 120, 120, 120 ],
+         "tab_text": [ 255, 255, 255 ],
+         "toolbar": [13, 0, 13],
+         "toolbar_button_icon": [ 255, 255, 255 ],
+         "toolbar_button_icon_inactive": [ 96, 96, 96 ]
+      }
+   },
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.0"
+}
