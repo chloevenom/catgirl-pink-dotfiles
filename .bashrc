@@ -9,7 +9,7 @@
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
-alias mango-conf='sudo nano $HOME/.config/mango/config.conf'
+alias mango-conf='sudo vim $HOME/.config/mango/config.conf'
 
 PS1='[\u@\h \W]\$ '
 
