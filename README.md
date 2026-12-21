@@ -1,5 +1,5 @@
 # 𑄝 catgirl-pink-dotfiles 𑄝
-these are my personal dotfiles for my rice of MangoWM (currently `0.16.2.r3.g42cad33-1` but i maybe plan on updating them to the latest version).
+these are my personal dotfiles for my rice of MangoWM (currently `0.19.17.r4.g8987acc-1` but i maybe plan on updating them to the latest version).
 
 alongside that, there are dotfiles for the following programs:
 - foot
