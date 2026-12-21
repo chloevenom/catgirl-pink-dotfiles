@@ -45,7 +45,7 @@
         "format-muted": "MUTE 󰝟",
         "format-icons": {
             "headphone": "",
-            "default": [" 󰕿", " 󰖀", " 󰕾"]
+            "default": ["󰕿", "󰖀", "󰕾"]
         },
         "on-click": "pavucontrol"
     },

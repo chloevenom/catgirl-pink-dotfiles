@@ -83,6 +83,10 @@ button:hover {
     color: #ffffff;
 }
 
+#clock {
+    font-weight: bold;
+}
+
 #pulseaudio {
     border-left: 1px solid #610061;
 }
@@ -199,6 +203,7 @@ label:focus {
 #workspaces button.active {
     color: #ff00ff;
     border-bottom: 1px solid #ff00ff;
+    font-weight: bold;
 }
 
 #scratchpad.empty {
