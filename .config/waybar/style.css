@@ -15,6 +15,7 @@ window#waybar {
     color: #ffffff;
     transition-property: background-color;
     transition-duration: .5s;
+    min-height: 0;
 }
 
 window#waybar.hidden {
@@ -75,7 +76,7 @@ button:hover {
 #backlight,
 #power-profiles-daemon,
 #battery {
-    padding: 0 10px;
+    padding: 0px 10px;
     background-color: #0D000D;
     border-bottom: 2px solid #610061;
     border-right: 1px solid #610061;

@@ -167,4 +167,4 @@ display-drun: "search";
   }
 }
 
-@theme "/home/chloe/.local/share/rofi/themes/catgirl-pink.rasi"
+@theme "/home/chloe/.config/rofi/catgirl-pink.rasi"

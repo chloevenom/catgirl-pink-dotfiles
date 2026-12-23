@@ -1,5 +1,5 @@
 {
-    "height":10,
+    "height":2,
     "spacing": 0,
     "modules-left": [
         "ext/workspaces",
@@ -24,6 +24,9 @@
     // Module Configs
 
     //Left
+    "ext/workspaces": {
+        "on-click": "activate"
+    },
 
     "tray": {
         "spacing": 10
